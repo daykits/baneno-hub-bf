@@ -1,5 +1,5 @@
 -- ============================================================
--- SCRIPT: DUA2DEV_hub - VERSION 2.0 (FAST)
+-- SCRIPT: datkits_hub - VERSION 2.0 (FAST)
 -- COMPATIBLE: VSMART JOY 4 (VOS 4.0) & DELTA X LATEST
 -- BẢN TỐI ƯU: raw tải sẵn + biên dịch sẵn -> bấm là chạy ngay
 --             toggle (chấm xanh) bật/tắt tức thì
@@ -35,7 +35,7 @@ pcall(function()
 end)
 
 -- --- TỰ ĐỘNG CHAT 1 LẦN KHI VỪA BẬT SCRIPT ---
-local msg = "Dua2dev Hub/Created by dua2dev"
+local msg = "datkits Hub/Created by datkits"
 
 task.spawn(function()
     pcall(function()
@@ -161,7 +161,7 @@ end)
 local function SendRobloxNotification(title, text, duration)
     pcall(function()
         StarterGui:SetCore("SendNotification", {
-            Title = title or "Dua2dev Hub",
+            Title = title or "datkits Hub",
             Text = text or "",
             Duration = duration or 3
         })
@@ -217,7 +217,7 @@ local function RunRaw(url)
         if f then
             f()
         else
-            SendRobloxNotification("Dua2dev Hub", "Không tải được script, thử lại!", 2)
+            SendRobloxNotification("datkits Hub", "Không tải được script, thử lại!", 2)
         end
     end)
 end
@@ -260,12 +260,12 @@ local function safeDestroy(name, parent)
     end
 end
 
-safeDestroy("DUA2DEV_hub_Core", getParentGui())
+safeDestroy("datkits_hub_Core", getParentGui())
 safeDestroy("AutoTypingOverlay", playerGui)
-safeDestroy("Dua2dev", playerGui)
+safeDestroy("datkits", playerGui)
 
 -- --- TỰ ĐỘNG LƯU / TẢI CÀI ĐẶT NGÔN NGỮ ---
-local SaveFileName = "Dua2devNgonNgu.json"
+local SaveFileName = "datkitsNgonNgu.json"
 
 local function saveLang(tbl)
     pcall(function()
@@ -346,7 +346,7 @@ barTitle.Font = Enum.Font.GothamBold
 barTitle.TextSize = 12
 barTitle.TextColor3 = Color3.fromRGB(255, 255, 255)
 barTitle.TextXAlignment = Enum.TextXAlignment.Left
-barTitle.Text = "LOADING DUA2DEV HUB..."
+barTitle.Text = "LOADING datkits HUB..."
 barTitle.TextTransparency = 1
 
 local percentLabel = Instance.new("TextLabel", barCard)
@@ -446,7 +446,7 @@ local textContents = {
 [[
 Dua2/lua Script Gui
 [STATUS] Injection completed successfully!
-[EXECUTE] Launching Dua2dev Hub V2.0...
+[EXECUTE] Launching datkits Hub V2.0...
 ]]
 }
 
@@ -454,13 +454,13 @@ Dua2/lua Script Gui
 local function ShowToast(msg, duration)
     task.spawn(function()
         pcall(function()
-            local gui = getParentGui():FindFirstChild("DUA2DEV_hub_Core")
+            local gui = getParentGui():FindFirstChild("datkits_hub_Core")
             if not gui then return end
-            local old = gui:FindFirstChild("Dua2dev_Toast")
+            local old = gui:FindFirstChild("datkits_Toast")
             if old then old:Destroy() end
 
             local toast = Instance.new("TextLabel")
-            toast.Name = "Dua2dev_Toast"
+            toast.Name = "datkits_Toast"
             toast.AnchorPoint = Vector2.new(0.5, 0)
             toast.Size = UDim2.new(0, 260, 0, 34)
             toast.Position = UDim2.new(0.5, 0, 0, -50)
@@ -503,7 +503,7 @@ local OriginalLighting = {
 }
 
 local ScreenGui = Instance.new("ScreenGui", getParentGui())
-ScreenGui.Name = "DUA2DEV_hub_Core"
+ScreenGui.Name = "datkits_hub_Core"
 ScreenGui.ResetOnSpawn = false
 ScreenGui.IgnoreGuiInset = true
 ScreenGui.DisplayOrder = 999
@@ -512,7 +512,7 @@ ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 -- --- TỪ ĐIỂN DỊCH ---
 local LangPack = {
     VN = {
-        Title = "Dua2dev Hub V2.0", SubTitle = "SCRIPT DUA2DEV HUB",
+        Title = "datkits Hub V2.0", SubTitle = "SCRIPT datkits HUB",
         Tag1 = "Trang chủ", Tag2 = "Bầu trời", Tag3 = "Hiệu ứng FE", Tag4 = "Giải trí", Tag5 = "Người chơi", Tag6 = "NPC", Tag7 = "Máy chủ", Tag8 = "Công cụ", Tag9 = "Giao diện", Tag10 = "Thế giới", Tag11 = "Ngôn ngữ", Tag12 = "Thông tin", Tag13 = "Khác", Tag14 = "Tạo Script", Tag15 = "Gui", Tag16 = "Màu chữ",
         HeaderSidebar = "Mục Lục", HeaderContent = "Danh sách script", SearchPlaceholder = "Tìm Script",
 
@@ -555,7 +555,7 @@ local LangPack = {
         ColorBrown = "Nâu gỗ", ColorGray = "Xám kim loại", ColorWhite = "Trắng tinh", ColorBlack = "Đen tuyền"
     },
     EN = {
-        Title = "Dua2dev Hub V2.0", SubTitle = "SCRIPT DUA2DEV HUB",
+        Title = "datkits Hub V2.0", SubTitle = "SCRIPT datkits HUB",
         Tag1 = "Home", Tag2 = "Sky", Tag3 = "FE Effects", Tag4 = "Entertainment", Tag5 = "Player", Tag6 = "NPC", Tag7 = "Server", Tag8 = "Tool", Tag9 = "UI Themes", Tag10 = "World", Tag11 = "Language", Tag12 = "Profile", Tag13 = "Other", Tag14 = "Create Script", Tag15 = "Gui", Tag16 = "Text Color",
         HeaderSidebar = "Index", HeaderContent = "Script List", SearchPlaceholder = "Search Script",
 
@@ -621,12 +621,12 @@ do
 -- Mọi đối tượng đăng ký vào bảng yếu (weak) nên nút bị xoá là tự dọn.
 -- Công thức: trong suốt thật = gốc + (1 - gốc) * alpha  (alpha = 0 -> y hệt bản gốc)
 -- ============================================================
-local UIFile = "Dua2devUI.json"
+local UIFile = "datkitsUI.json"
 local ALPHA_MAX = 0.9  -- tối đa 90% để giao diện không biến mất hoàn toàn
 local UIA = {Master = 0, Bg = 0, Btn = 0, Stroke = 0, Glow = 0, Text = 0}
 local TEXT_DEFAULT = Color3.fromRGB(255, 242, 242)
 
--- Cài đặt Kính lỏng (lưu cùng file Dua2devUI.json)
+-- Cài đặt Kính lỏng (lưu cùng file datkitsUI.json)
 UX.GCfg = {on = false, c = nil, density = nil, rainbow = false}
 UX.GlassOn = false
 
@@ -870,7 +870,7 @@ end
 -- (Vòng lặp màu giao diện + màu bầu trời cầu vồng đã được gom vào VÒNG LẶP DUY NHẤT bên dưới)
 
 -- ============================================================
--- GIAO DIỆN MỚI - dựng lại y hệt UI mẫu (Bom2dev), chỉ đổi tên + nối vào các tag Dua2dev
+-- GIAO DIỆN MỚI - dựng lại y hệt UI mẫu (Bom2dev), chỉ đổi tên + nối vào các tag datkits
 -- ============================================================
 local MAIN_W = 430
 local MAIN_H = 276
@@ -987,7 +987,7 @@ end
 
 -- --- NÚT LOGO MỞ/ĐÓNG ---
 local toggleBack = Instance.new("Frame")
-toggleBack.Name = "Dua2dev_ToggleBtn"
+toggleBack.Name = "datkits_ToggleBtn"
 toggleBack.Size = UDim2.new(0, 58, 0, 58)
 toggleBack.Position = UDim2.new(0, 8, 0.5, -29)
 toggleBack.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
@@ -1149,7 +1149,7 @@ local TitleMenu = Instance.new("TextLabel")
 TitleMenu.Size = UDim2.new(1, -210, 0, 20)
 TitleMenu.Position = UDim2.new(0, 52, 0, 8)
 TitleMenu.BackgroundTransparency = 1
-TitleMenu.Text = "Dua2dev Hub 2.0"
+TitleMenu.Text = "datkits Hub 2.0"
 TitleMenu.Font = Enum.Font.GothamBlack
 TitleMenu.TextSize = 17
 TitleMenu.TextXAlignment = Enum.TextXAlignment.Left
@@ -1160,7 +1160,7 @@ local SubTitleMenu = Instance.new("TextLabel")
 SubTitleMenu.Size = UDim2.new(1, -210, 0, 14)
 SubTitleMenu.Position = UDim2.new(0, 52, 0, 28)
 SubTitleMenu.BackgroundTransparency = 1
-SubTitleMenu.Text = "SCRIPT DUA2DEV HUB"
+SubTitleMenu.Text = "SCRIPT datkits HUB"
 SubTitleMenu.Font = Enum.Font.Gotham
 SubTitleMenu.TextSize = 9
 SubTitleMenu.TextXAlignment = Enum.TextXAlignment.Left
@@ -1769,13 +1769,13 @@ local function AddBtn(text, func, isToggle, initialState)
             UX.SetDotActive(dot, newState)
             -- Chạy chức năng trước tiên
             local ok, err = pcall(func, newState, btn, dot)
-            if not ok then warn("[Dua2dev] " .. tostring(err)) end
+            if not ok then warn("[datkits] " .. tostring(err)) end
             -- Âm thanh + thông báo để sau, không chặn
             task.defer(function()
                 PlaySoundEffect(6026987522, 0.3)
                 local txt = LangPack[_G.CurrentLang]
                 local stateStr = newState and (txt.NotifEnabled .. text) or (txt.NotifDisabled .. text)
-                SendRobloxNotification("Dua2dev Hub", stateStr, 2)
+                SendRobloxNotification("datkits Hub", stateStr, 2)
             end)
         else
             task.spawn(func, btn, dot)
@@ -1786,9 +1786,9 @@ local function AddBtn(text, func, isToggle, initialState)
 end
 
 -- ============================================================
--- MỤC TẠO SCRIPT (y hệt UI mẫu) - lưu vào file Dua2devScript.json
+-- MỤC TẠO SCRIPT (y hệt UI mẫu) - lưu vào file datkitsScript.json
 -- ============================================================
-local ScriptFile = "Dua2devScript.json"
+local ScriptFile = "datkitsScript.json"
 
 local function loadScriptData()
     local data = {scripts = {}}
@@ -1896,12 +1896,12 @@ local function addCustomScript(name, code)
         Script = code
     })
     saveCustomScripts()
-    if _G.Dua2devRefreshCustom then _G.Dua2devRefreshCustom() end
+    if _G.datkitsRefreshCustom then _G.datkitsRefreshCustom() end
 end
 
 do
     createOverlay = Instance.new("Frame")
-    createOverlay.Name = "Dua2dev_CreateOverlay"
+    createOverlay.Name = "datkits_CreateOverlay"
     createOverlay.Size = UDim2.new(1, 0, 1, 0)
     createOverlay.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
     createOverlay.BackgroundTransparency = 0.42
@@ -2292,10 +2292,10 @@ UserInputService.JumpRequest:Connect(function()
 end)
 
 -- --- ÂM THANH NHẠC TACOS (tải sẵn để bật là phát ngay) ---
-local TacosSound = SoundService:FindFirstChild("Dua2dev_TacosMusic")
+local TacosSound = SoundService:FindFirstChild("datkits_TacosMusic")
 if not TacosSound then
     TacosSound = Instance.new("Sound")
-    TacosSound.Name = "Dua2dev_TacosMusic"
+    TacosSound.Name = "datkits_TacosMusic"
     TacosSound.SoundId = "rbxassetid://142376088"
     TacosSound.Volume = 1
     TacosSound.Looped = true
@@ -2350,7 +2350,7 @@ local HiddenSkyObjects = {}
 
 local function HideGameSky()
     for _, v in ipairs(Lighting:GetChildren()) do
-        if (v:IsA("Sky") or v:IsA("Atmosphere")) and not string.find(v.Name, "Dua2dev_") then
+        if (v:IsA("Sky") or v:IsA("Atmosphere")) and not string.find(v.Name, "datkits_") then
             table.insert(HiddenSkyObjects, v)
             v.Parent = nil
         end
@@ -2373,7 +2373,7 @@ local function ResetSkyEffects()
     _G.SkyKey = nil
 
     for _, v in ipairs(Lighting:GetChildren()) do
-        if v:IsA("Sky") and string.find(v.Name, "Dua2dev_") then v:Destroy() end
+        if v:IsA("Sky") and string.find(v.Name, "datkits_") then v:Destroy() end
     end
     RestoreGameSky()
 
@@ -2411,7 +2411,7 @@ local function ApplySkyColor(color, mode, key)
     _G.SkyMode = mode or "Static"
     _G.SkyStaticColor = color
     _G.SkyKey = key
-    MakeEmptySky("Dua2dev_CustomSky")
+    MakeEmptySky("datkits_CustomSky")
 
     if _G.SkyMode == "Static" and color and not DiscoActive then
         Lighting.OutdoorAmbient = color
@@ -2431,7 +2431,7 @@ local function Enable666Sky(key)
     Lighting.ClockTime = 0
     Lighting.OutdoorAmbient = Color3.fromRGB(0, 0, 0)
     Lighting.Ambient = Color3.fromRGB(0, 0, 0)
-    MakeEmptySky("Dua2dev_Sky666")
+    MakeEmptySky("datkits_Sky666")
 
     local token = _G.SkyToken
     task.spawn(function()
@@ -2468,9 +2468,9 @@ local function UpdatePlayerEsp()
         if _G.PlayerEspStatus then
             for _, p in pairs(Players:GetPlayers()) do
                 if p ~= Player and p.Character and p.Character:FindFirstChild("HumanoidRootPart") then
-                    if not p.Character:FindFirstChild("Dua2dev_PlayerESP") then
+                    if not p.Character:FindFirstChild("datkits_PlayerESP") then
                         local hl = Instance.new("Highlight")
-                        hl.Name = "Dua2dev_PlayerESP"
+                        hl.Name = "datkits_PlayerESP"
                         hl.FillColor = Color3.fromRGB(255, 0, 0)
                         hl.OutlineColor = Color3.fromRGB(255, 255, 255)
                         hl.Parent = p.Character
@@ -2479,8 +2479,8 @@ local function UpdatePlayerEsp()
             end
         else
             for _, p in pairs(Players:GetPlayers()) do
-                if p.Character and p.Character:FindFirstChild("Dua2dev_PlayerESP") then
-                    p.Character.Dua2dev_PlayerESP:Destroy()
+                if p.Character and p.Character:FindFirstChild("datkits_PlayerESP") then
+                    p.Character.datkits_PlayerESP:Destroy()
                 end
             end
         end
@@ -2500,9 +2500,9 @@ local function UpdateNpcEsp()
             local n = 0
             for _, v in pairs(workspace:GetDescendants()) do
                 if v:IsA("Model") and v:FindFirstChildOfClass("Humanoid") and not Players:GetPlayerFromCharacter(v) then
-                    if not v:FindFirstChild("Dua2dev_NpcESP") then
+                    if not v:FindFirstChild("datkits_NpcESP") then
                         local hl = Instance.new("Highlight")
-                        hl.Name = "Dua2dev_NpcESP"
+                        hl.Name = "datkits_NpcESP"
                         hl.FillColor = Color3.fromRGB(0, 255, 100)
                         hl.OutlineColor = Color3.fromRGB(255, 255, 255)
                         hl.Parent = v
@@ -2596,7 +2596,7 @@ local function HopServer(sortOrder, pick, notFoundMsg)
             if target then
                 TeleportService:TeleportToPlaceInstance(game.PlaceId, target, Player)
             elseif notFoundMsg then
-                SendRobloxNotification("Dua2dev Hub", notFoundMsg, 2)
+                SendRobloxNotification("datkits Hub", notFoundMsg, 2)
             end
         end
     end)
@@ -2622,7 +2622,7 @@ local function SetCamUnlock(state)
     CamUnlock.Enabled = state and true or false
     _G.CamUnlockStatus = CamUnlock.Enabled
     CamUnlock.Token += 1
-    pcall(function() RunService:UnbindFromRenderStep("Dua2dev_CamUnlock") end)
+    pcall(function() RunService:UnbindFromRenderStep("datkits_CamUnlock") end)
 
     if CamUnlock.Enabled then
         CamUnlock.Orig = {
@@ -2634,7 +2634,7 @@ local function SetCamUnlock(state)
         CamUnlock.Min = CAM_START_ZOOM
         CamUnlockApply() -- áp dụng ngay, không chờ khung hình kế
         -- Chạy ngay trước khi camera cập nhật mỗi khung hình để game không ghi đè được
-        RunService:BindToRenderStep("Dua2dev_CamUnlock", Enum.RenderPriority.Camera.Value - 1, CamUnlockApply)
+        RunService:BindToRenderStep("datkits_CamUnlock", Enum.RenderPriority.Camera.Value - 1, CamUnlockApply)
         local token = CamUnlock.Token
         task.delay(0.8, function()
             if CamUnlock.Enabled and CamUnlock.Token == token then CamUnlock.Min = CAM_MIN_ZOOM end
@@ -2728,7 +2728,7 @@ LoadTag[1] = function()
         if val and hum then
             hum.UseJumpPower = true
             hum.JumpPower = val
-            SendRobloxNotification("Dua2dev Hub", text.NotifJumpPowerSet .. val, 2)
+            SendRobloxNotification("datkits Hub", text.NotifJumpPowerSet .. val, 2)
         end
     end)
     AddBtn(text.BtnAirStand, function() RunRaw(P("YaGjnt4Y")) end, false)
@@ -2873,7 +2873,7 @@ LoadTag[5] = function()
                     p.Character.HumanoidRootPart.CFrame = pRoot.CFrame * CFrame.new(0, 0, -4)
                 end
             end
-            SendRobloxNotification("Dua2dev Hub", "Đã gom người chơi!", 2)
+            SendRobloxNotification("datkits Hub", "Đã gom người chơi!", 2)
         end
     end, false)
     AddBtn(text.BtnPlayerEsp, function(state)
@@ -2901,7 +2901,7 @@ LoadTag[6] = function()
                     if npcRoot then npcRoot.CFrame = pRoot.CFrame * CFrame.new(0, 0, -5) end
                 end
             end
-            SendRobloxNotification("Dua2dev Hub", "Đã gom tất cả NPC!", 2)
+            SendRobloxNotification("datkits Hub", "Đã gom tất cả NPC!", 2)
         end
     end, false)
     AddBtn(text.BtnPrompt, function(state) SetFastPrompt(state) end, true, FastPrompt.Enabled)
@@ -2912,7 +2912,7 @@ LoadTag[7] = function()
     ClearScroll() HighlightTab(7) UpdateHeaders() local text = LangPack[_G.CurrentLang]
 
     AddBtn(text.BtnRejoin, function()
-        SendRobloxNotification("Dua2dev Hub", "Đang kết nối lại...", 2)
+        SendRobloxNotification("datkits Hub", "Đang kết nối lại...", 2)
         pcall(function()
             if #Players:GetPlayers() <= 1 then
                 TeleportService:Teleport(game.PlaceId, Player)
@@ -2923,7 +2923,7 @@ LoadTag[7] = function()
     end, false)
 
     AddBtn(text.BtnServerHop, function()
-        SendRobloxNotification("Dua2dev Hub", "Đang tìm máy chủ mới...", 2)
+        SendRobloxNotification("datkits Hub", "Đang tìm máy chủ mới...", 2)
         HopServer("Desc", function(list)
             for _, s in ipairs(list) do
                 if s.playing < s.maxPlayers and s.id ~= game.JobId then return s.id end
@@ -2932,7 +2932,7 @@ LoadTag[7] = function()
     end, false)
 
     AddBtn(text.BtnLowServer, function()
-        SendRobloxNotification("Dua2dev Hub", "Đang tìm máy chủ ít người...", 2)
+        SendRobloxNotification("datkits Hub", "Đang tìm máy chủ ít người...", 2)
         HopServer("Asc", function(list)
             for _, s in ipairs(list) do
                 if s.playing > 0 and s.id ~= game.JobId then return s.id end
@@ -2941,7 +2941,7 @@ LoadTag[7] = function()
     end, false)
 
     AddBtn(text.BtnVipServer, function()
-        SendRobloxNotification("Dua2dev Hub", "Đang tìm máy chủ VIP...", 2)
+        SendRobloxNotification("datkits Hub", "Đang tìm máy chủ VIP...", 2)
         HopServer("Asc", function(list)
             for _, s in ipairs(list) do
                 if s.playing == 1 and s.id ~= game.JobId then return s.id end
@@ -2968,7 +2968,7 @@ LoadTag[8] = function()
                 PlaySoundEffect(6026987522, 0.4)
             end
         end)
-        SendRobloxNotification("Dua2dev Hub", "Đã lấy dụng cụ TP!", 2)
+        SendRobloxNotification("datkits Hub", "Đã lấy dụng cụ TP!", 2)
     end, false)
     AddBtn(text.BtnDupeTool, function()
         local character = Player.Character
@@ -2977,7 +2977,7 @@ LoadTag[8] = function()
             local currentTool = character:FindFirstChildOfClass("Tool")
             if currentTool then
                 currentTool:Clone().Parent = backpack
-                SendRobloxNotification("Dua2dev Hub", "Đã nhân đôi dụng cụ!", 2)
+                SendRobloxNotification("datkits Hub", "Đã nhân đôi dụng cụ!", 2)
             end
         end
     end, false)
@@ -2995,7 +2995,7 @@ LoadTag[9] = function()
                 _G.ThemeMode = "Static"
                 _G.StaticColor = color
             end
-            SendRobloxNotification("Dua2dev Hub", text.NotifThemeSet .. btnText, 2)
+            SendRobloxNotification("datkits Hub", text.NotifThemeSet .. btnText, 2)
         end, false)
     end
 
@@ -3065,7 +3065,7 @@ end
 local function ApplyLanguage(code)
     _G.CurrentLang = code
     saveLang({lang = string.lower(code)})
-    SendRobloxNotification("Dua2dev Hub", LangPack[code].NotifLangChanged, 2)
+    SendRobloxNotification("datkits Hub", LangPack[code].NotifLangChanged, 2)
     SyncCreateText()
     for id, tabBtn in pairs(CreatedTabs) do
         SetTabText(tabBtn, LangPack[code]["Tag" .. id] or ("Tab " .. id))
@@ -3118,7 +3118,7 @@ LoadTag[12] = function()
             if #shown > 28 then shown = shown:sub(1, 28) .. "..." end
             if ok then
                 ShowToast("✔ " .. text.ProfCopied .. shown, 2)
-                SendRobloxNotification("Dua2dev Hub", text.ProfCopied .. shown, 2)
+                SendRobloxNotification("datkits Hub", text.ProfCopied .. shown, 2)
             else
                 ShowToast("✘ " .. (_G.CurrentLang == "VN" and "Không sao chép được" or "Copy failed"), 2)
             end
@@ -3365,7 +3365,7 @@ end
 --   * Nền kính trong + viền sáng + vệt sáng đầu khung + vệt sáng quét + làm mờ nền
 --   * Chỉnh màu kính: bảng màu, HEX, độ trong, cầu vồng, preset
 --   * Khi bật: viền giao diện tự chuyển trắng, khi tắt: trả lại như cũ
---   * Mọi cài đặt lưu trong Dua2devUI.json
+--   * Mọi cài đặt lưu trong datkitsUI.json
 -- Toàn bộ nằm trong 1 hàm nên không tốn biến local cấp cao nhất.
 -- ============================================================
 UX.InitGlass = function()
@@ -3380,10 +3380,10 @@ UX.InitGlass = function()
     local KINDS = {"Bg", "Btn"}
     local GS = {on = false, rb = nil, rv = 0.6, mg = nil, prev = nil}
 
-    local old = Lighting:FindFirstChild("Dua2devGlassBlur")
+    local old = Lighting:FindFirstChild("datkitsGlassBlur")
     if old then old:Destroy() end
     local blur = Instance.new("BlurEffect")
-    blur.Name = "Dua2devGlassBlur"
+    blur.Name = "datkitsGlassBlur"
     blur.Size = 0
     blur.Parent = Lighting
 
@@ -3829,7 +3829,7 @@ end
 UX.InitGlass()
 end
 
-_G.Dua2devRefreshCustom = function()
+_G.datkitsRefreshCustom = function()
     if CurrentActiveTag == 14 and LoadTag[14] then LoadTag[14]() end
 end
 
@@ -3927,5 +3927,5 @@ task.spawn(function()
     ToggleBtn.Visible = true
     LoadTag[1]()
     ToggleMenu()
-    SendRobloxNotification("Dua2dev Hub", "Khởi chạy thành công V2.0!", 3)
+    SendRobloxNotification("datkits Hub", "Khởi chạy thành công V2.0!", 3)
 end)
