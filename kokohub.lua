@@ -24,9 +24,9 @@ end
 
 loadstring(game:HttpGet("https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/lib%20koko"))()
 
-local lib = loadstring(game:HttpGet("https://raw.githubusercontent.com/bloxfruitsnokey/Banana/refs/heads/main/Koko/ui.luau"))()
+local lib = loadstring(game:HttpGet("https://raw.githubusercontent.com/daykits/daykits-website/refs/heads/main/kokoui.luau"))()
 local v5 = lib:CreateWindow({
-	Title = "Koko Hub",
+	Title = "ai hoi Hub",
 	Subtitle = "by DEOBT",
 	Image = "rbxassetid://98702882919451"
 })
