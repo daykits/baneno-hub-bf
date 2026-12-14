@@ -1,5 +1,5 @@
 -- ============================================================================
--- TzuanLogEnv (.lph) Luraph Deobfuscator — Luraph v15.2 (devirt + luaclean)
+-- (.lph) Luraph Deobfuscator — Luraph v15.2 (devirt + luaclean)
 -- Discord https://discord.com/invite/usv255Pw4t
 -- DEOBT AI DEOBF nhung ba vc
 -- The Key system has been deleted by Xuan An Dsc:@xuanan4066
@@ -89,7 +89,7 @@ end)() then
 					local v16
 
 					local tbl17 = {
-						LibraryUrl = "https://nighthub.site/uilibrary.lua",
+						LibraryUrl = "https://raw.githubusercontent.com/daykits/luoiqua/refs/heads/main/UI-NIGHT-Z.lua",
 						LibraryFile = "NightZ.lua",
 					}
 
