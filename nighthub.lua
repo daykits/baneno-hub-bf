@@ -83,7 +83,7 @@ end)() then
 
 				do
 					pcall(function()
-						game:GetService("StarterGui"):SetCore("SendNotification", { Title = "Night Hub", Text = "Loading script...", Duration = 5 })
+						game:GetService("StarterGui"):SetCore("SendNotification", { Title = "chien de", Text = "Loading script...", Duration = 5 })
 					end)
 
 					local v16
@@ -26544,13 +26544,13 @@ end)() then
 					end
 
 					v11 = v16.CreateWindow({
-						Title = "NIGHT HUB",
+						Title = "DAYKITS HUB",
 						SubTitle = "B L O X  F R U I T S",
 						Owner = "Night",
-						Version = "Z 1.0",
+						Version = "V 2.0",
 						About = "Blox Fruits auto farm",
-						Discord = "discord.gg/VnHnDCTVCE",
-						Website = "nighthub.site",
+						Discord = "https://discord.gg/sCgHQxrNY",
+						Website = "https://nighthub.site",
 						Language = v10,
 						OnLanguage = function(arg)
 							local language = getgenv().__NightHubBfZ.Flags.Language
